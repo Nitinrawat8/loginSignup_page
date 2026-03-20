@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Auth — Login & Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+ 
+</head>
+<body>
+  <div class="blob2"></div>
+
+  <!-- The hidden checkbox is the toggle mechanism -->
+  <input type="checkbox" id="toggle"/>
+
+  <div class="wrapper">
+    <div class="card">
+
+      <!-- Tab bar -->
+      <div class="tabs">
+        <label class="tab-label tab-login" for="toggle">Login</label>
+        <label class="tab-label tab-signup" for="toggle">Sign Up</label>
+      </div>
+
+      <!-- ════════════ LOGIN PANEL ════════════ -->
+      <div class="panel panel-login">
+        <div class="panel-header">
+          <div class="ornament"><span>Welcome</span></div>
+          <h2>Good to see you <span>again.</span></h2>
+          <p>Sign in to continue your journey.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="l-email">Email address</label>
+          <input type="email" id="l-email" placeholder="you@example.com"/>
+        </div>
+
+        <div class="form-group">
+          <label for="l-pass">Password</label>
+          <input type="password" id="l-pass" placeholder="••••••••••"/>
+        </div>
+
+        <div class="forgot-row">
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" id="remember"/>
+          <span>Remember me for 30 days</span>
+        </div>
+
+        <button class="btn">Sign In</button>
+
+        <div class="divider">or continue with</div>
+
+        <div class="socials">
+          <a class="social-btn" href="#">
+            <!-- Google icon -->
+            <svg width="18" height="18" viewBox="0 0 48 48">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.29-8.16 2.29-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+            </svg>
+            Google
+          </a>
+          <a class="social-btn" href="#">
+            <!-- GitHub icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+
+        <p class="switch-link">
+          Don't have an account? <label for="toggle">Create one →</label>
+        </p>
+      </div>
+
+      <!-- ════════════ SIGN UP PANEL ════════════ -->
+      <div class="panel panel-signup">
+        <div class="panel-header">
+          <div class="ornament"><span>New here</span></div>
+          <h2>Create your <span>account.</span></h2>
+          <p>Join us — it only takes a minute.</p>
+        </div>
+
+        <div class="row">
+          <div class="form-group">
+            <label for="s-fname">First name</label>
+            <input type="text" id="s-fname" placeholder="Jane"/>
+          </div>
+          <div class="form-group">
+            <label for="s-lname">Last name</label>
+            <input type="text" id="s-lname" placeholder="Doe"/>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="s-email">Email address</label>
+          <input type="email" id="s-email" placeholder="you@example.com"/>
+        </div>
+
+        <div class="form-group">
+          <label for="s-pass">Password</label>
+          <input type="password" id="s-pass" placeholder="Min. 8 characters"/>
+        </div>
+
+        <div class="form-group">
+          <label for="s-confirm">Confirm password</label>
+          <input type="password" id="s-confirm" placeholder="Repeat password"/>
+        </div>
+
+        <div class="check-row" style="margin-bottom:1.5rem">
+          <input type="checkbox" id="terms"/>
+          <span>I agree to the <a href="#">Terms of Service</a> &amp; <a href="#">Privacy Policy</a></span>
+        </div>
+
+        <button class="btn">Create Account</button>
+
+        <div class="divider">or sign up with</div>
+
+        <div class="socials">
+          <a class="social-btn" href="#">
+            <svg width="18" height="18" viewBox="0 0 48 48">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.29-8.16 2.29-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+            </svg>
+            Google
+          </a>
+          <a class="social-btn" href="#">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+
+        <p class="switch-link">
+          Already have an account? <label for="toggle">← Sign in</label>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+
+
+</html>
